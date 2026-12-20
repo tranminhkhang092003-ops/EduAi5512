@@ -1,0 +1,6 @@
+{
+  "name": "Informatics 5512 — Lesson Plan Studio",
+  "description": "Convert Vietnamese High School Informatics textbook lessons (Grades 10–12) into standardized Official Dispatch 5512/BGDĐT-GDTrH (Appendix IV) lesson plans, interactive diagrams, audio summaries, and dual-role quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
